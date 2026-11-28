@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meadowlanepress.github.io/carbattery-check/sitemap-index.xml
